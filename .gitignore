@@ -1,4 +1,5 @@
 # Logs
+
 logs
 *.log
 npm-debug.log*
@@ -13,11 +14,13 @@ dist-ssr
 *.local
 
 # Environment Variables
+
 .env
 .venv
 venv/
 
 # Editor directories and files
+
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -27,3 +30,45 @@ venv/
 *.njsproj
 *.sln
 *.sw?
+
+# -----------------------------
+
+# Added for Python / Django
+
+# -----------------------------
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+db.sqlite3
+*.sqlite3
+
+# Django / Python build
+
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+
+# Virtual environments (extra safety)
+
+env/
+ENV/
+
+# Backend media / uploads (if any)
+
+media/
+uploads/
+
+# OS
+
+Thumbs.db
